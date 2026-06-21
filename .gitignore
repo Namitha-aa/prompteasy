@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env
+*.log
+mock_db.json
+vite-dev.*.log
